@@ -1,0 +1,1329 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EcoBottle - The Smart & Eco-Friendly Water Bottle</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="styles/main.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body class="bg-gray-50">
+    <nav class="md:hidden fixed top-4 right-4 z-50">
+        <button id="hamburger-menu" class="p-3 bg-white rounded-full shadow-lg">
+            <svg class="w-6 h-6 text-gray-800" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path>
+            </svg>
+        </button>
+    </nav>
+
+    <nav id="mobile-nav" class="fixed right-0 top-0 h-full w-64 bg-white/95 backdrop-blur-lg z-50 transform translate-x-full transition-transform duration-300 ease-in-out md:hidden">
+        <div class="relative w-full h-full p-6">
+            <div class="flex items-center justify-between mb-8">
+                <div class="text-2xl font-bold text-transparent bg-gradient-to-r from-blue-600 to-purple-600 bg-clip-text">
+                    EcoBottle
+                </div>
+                <button id="close-mobile-nav" class="p-2 rounded-full hover:bg-gray-100 transition-colors">
+                    <svg class="w-6 h-6 text-gray-800" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>
+                    </svg>
+                </button>
+            </div>
+            
+            <div class="flex flex-col space-y-4">
+                <a href="#home" class="p-4 rounded-xl text-gray-800 font-semibold hover:bg-gradient-to-r hover:from-blue-500 hover:to-purple-500 hover:text-white transition-all duration-300">
+                    🏠 Home
+                </a>
+                <a href="#features" class="p-4 rounded-xl text-gray-800 font-semibold hover:bg-gradient-to-r hover:from-blue-500 hover:to-purple-500 hover:text-white transition-all duration-300">
+                    ⭐ Features
+                </a>
+                <a href="#comparison" class="p-4 rounded-xl text-gray-800 font-semibold hover:bg-gradient-to-r hover:from-blue-500 hover:to-purple-500 hover:text-white transition-all duration-300">
+                    ⚖️ Comparison
+                </a>
+                <a href="#demo" class="p-4 rounded-xl text-gray-800 font-semibold hover:bg-gradient-to-r hover:from-blue-500 hover:to-purple-500 hover:text-white transition-all duration-300">
+                    🚀 Demo
+                </a>
+                <a href="#gallery" class="p-4 rounded-xl text-gray-800 font-semibold hover:bg-gradient-to-r hover:from-blue-500 hover:to-purple-500 hover:text-white transition-all duration-300">
+                    🖼️ Gallery
+                </a>
+                <a href="#testimonials" class="p-4 rounded-xl text-gray-800 font-semibold hover:bg-gradient-to-r hover:from-blue-500 hover:to-purple-500 hover:text-white transition-all duration-300">
+                    💬 Testimonials
+                </a>
+            </div>
+        </div>
+    </nav>
+    
+    <nav class="hidden md:block fixed right-6 top-1/2 transform -translate-y-1/2 z-50">
+        <div class="bg-white/90 backdrop-blur-lg rounded-2xl shadow-2xl border border-gray-200 p-4">
+            <div class="flex flex-col items-center space-y-6">
+                <div class="text-2xl font-bold text-transparent bg-gradient-to-r from-blue-600 to-purple-600 bg-clip-text">
+                    🌱
+                </div>
+                <div class="flex flex-col space-y-4">
+                    <a href="#home" class="group relative p-3 rounded-xl hover:bg-gradient-to-r hover:from-blue-500 hover:to-purple-500 transition-all duration-300 hover:scale-110" title="Home">
+                        <span class="text-xl group-hover:text-white transition-colors">🏠</span>
+                        <div class="absolute right-full mr-3 top-1/2 transform -translate-y-1/2 bg-gray-800 text-white px-3 py-1 rounded-lg text-sm opacity-0 group-hover:opacity-100 transition-opacity whitespace-nowrap">
+                            Home
+                        </div>
+                    </a>
+                    <a href="#features" class="group relative p-3 rounded-xl hover:bg-gradient-to-r hover:from-blue-500 hover:to-purple-500 transition-all duration-300 hover:scale-110" title="Features">
+                        <span class="text-xl group-hover:text-white transition-colors">⭐</span>
+                        <div class="absolute right-full mr-3 top-1/2 transform -translate-y-1/2 bg-gray-800 text-white px-3 py-1 rounded-lg text-sm opacity-0 group-hover:opacity-100 transition-opacity whitespace-nowrap">
+                            Features
+                        </div>
+                    </a>
+                    <a href="#comparison" class="group relative p-3 rounded-xl hover:bg-gradient-to-r hover:from-blue-500 hover:to-purple-500 transition-all duration-300 hover:scale-110" title="Comparison">
+                        <span class="text-xl group-hover:text-white transition-colors">⚖️</span>
+                        <div class="absolute right-full mr-3 top-1/2 transform -translate-y-1/2 bg-gray-800 text-white px-3 py-1 rounded-lg text-sm opacity-0 group-hover:opacity-100 transition-opacity whitespace-nowrap">
+                            Comparison
+                        </div>
+                    </a>
+                    <a href="#demo" class="group relative p-3 rounded-xl hover:bg-gradient-to-r hover:from-blue-500 hover:to-purple-500 transition-all duration-300 hover:scale-110" title="Demo">
+                        <span class="text-xl group-hover:text-white transition-colors">🚀</span>
+                        <div class="absolute right-full mr-3 top-1/2 transform -translate-y-1/2 bg-gray-800 text-white px-3 py-1 rounded-lg text-sm opacity-0 group-hover:opacity-100 transition-opacity whitespace-nowrap">
+                            Demo
+                        </div>
+                    </a>
+                    <a href="#gallery" class="group relative p-3 rounded-xl hover:bg-gradient-to-r hover:from-blue-500 hover:to-purple-500 transition-all duration-300 hover:scale-110" title="Gallery">
+                        <span class="text-xl group-hover:text-white transition-colors">🖼️</span>
+                        <div class="absolute right-full mr-3 top-1/2 transform -translate-y-1/2 bg-gray-800 text-white px-3 py-1 rounded-lg text-sm opacity-0 group-hover:opacity-100 transition-opacity whitespace-nowrap">
+                            Gallery
+                        </div>
+                    </a>
+                    <a href="#testimonials" class="group relative p-3 rounded-xl hover:bg-gradient-to-r hover:from-blue-500 hover:to-purple-500 transition-all duration-300 hover:scale-110" title="Testimonials">
+                        <span class="text-xl group-hover:text-white transition-colors">💬</span>
+                        <div class="absolute right-full mr-3 top-1/2 transform -translate-y-1/2 bg-gray-800 text-white px-3 py-1 rounded-lg text-sm opacity-0 group-hover:opacity-100 transition-opacity whitespace-nowrap">
+                            Testimonials
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <section id="home" class="hero-gradient min-h-screen flex items-center">
+            <div class="container mx-auto px-6">
+                <div class="grid md:grid-cols-2 gap-12 items-center">
+                    <div class="text-white fade-in">
+                        <h1 class="text-5xl md:text-6xl font-bold mb-6 leading-tight">
+                            Revolutionize Your Hydration with <span class="text-yellow-300">EcoBottle</span>
+                        </h1>
+                        <p class="text-xl mb-8 text-blue-100">
+                            The eco-friendly smart water bottle with an integrated temperature sensor. Stay optimally hydrated while protecting the planet.
+                        </p>
+                        <button onclick="scrollToSection('demo')" class="btn-primary text-white px-8 py-4 rounded-full text-lg font-semibold pulse-animation">
+                            Try the Demo Now 🚀
+                        </button>
+                    </div>
+                    <div class="fade-in">
+                        <div class="relative floating">
+                            <svg viewBox="0 0 300 400" class="w-full max-w-md mx-auto">
+                                <ellipse cx="150" cy="350" rx="80" ry="30" fill="#e0f2fe" opacity="0.3"/>
+                                <rect x="70" y="100" width="160" height="250" rx="80" fill="url(#bottleGradient)" stroke="#0369a1" stroke-width="3"/>
+                                
+                                <rect x="90" y="80" width="120" height="30" rx="15" fill="#1e40af"/>
+                                <rect x="100" y="70" width="100" height="20" rx="10" fill="#3b82f6"/>
+                                
+                                <rect x="110" y="150" width="80" height="40" rx="10" fill="#1f2937"/>
+                                <text x="150" y="175" text-anchor="middle" fill="#10b981" font-size="16" font-weight="bold">25°C</text>
+                                
+                                <rect x="80" y="200" width="140" height="140" rx="70" fill="url(#waterGradient)" opacity="0.7"/>
+                                
+                                <circle cx="150" cy="270" r="25" fill="#10b981" opacity="0.2"/>
+                                <text x="150" y="278" text-anchor="middle" fill="#059669" font-size="24">🌱</text>
+                                
+                                <defs>
+                                    <linearGradient id="bottleGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                                        <stop offset="0%" style="stop-color:#f0f9ff"/>
+                                        <stop offset="100%" style="stop-color:#e0f2fe"/>
+                                    </linearGradient>
+                                    <linearGradient id="waterGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+                                        <stop offset="0%" style="stop-color:#06b6d4"/>
+                                        <stop offset="100%" style="stop-color:#0891b2"/>
+                                    </linearGradient>
+                                </defs>
+                            </svg>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <div id="notification" class="fixed top-20 left-1/2 transform -translate-x-1/2 bg-gradient-to-r from-green-500 to-blue-500 text-white px-6 py-3 rounded-full shadow-lg z-40 opacity-0 invisible transition-all duration-300">
+            <div class="flex items-center space-x-3">
+                <span class="text-lg">🎉</span>
+                <span id="notificationText" class="font-semibold">Welcome to EcoBottle!</span>
+                <button id="hide-notification-btn" class="ml-2 text-white hover:text-gray-200">✕</button>
+            </div>
+        </div>
+        
+        <section id="flash-sale" class="py-20 bg-gradient-to-r from-pink-500 to-rose-600 text-white text-center relative overflow-hidden">
+            <div class="absolute inset-0 bg-white/10 backdrop-blur-lg"></div>
+            <div class="container mx-auto px-6 relative z-10">
+                <div class="fade-in">
+                    <div class="inline-flex items-center space-x-4 mb-4">
+                        <span class="text-5xl animate-bounce">⚡</span>
+                        <h2 class="text-5xl md:text-6xl font-extrabold drop-shadow-lg">Flash Sale!</h2>
+                        <span class="text-5xl animate-bounce">⚡</span>
+                    </div>
+                    <p class="text-2xl mb-6 font-medium text-pink-100 max-w-2xl mx-auto">
+                        Time to save! Get your EcoBottle now and enjoy a limited special discount. Don't miss this rare opportunity!
+                    </p>
+                    <div class="flex justify-center space-x-6 text-gray-900 font-bold mb-10">
+                        <div class="bg-white rounded-2xl p-6 w-24">
+                            <span id="countdown-hours" class="block text-4xl">00</span>
+                            <span class="block text-sm">Hours</span>
+                        </div>
+                        <div class="bg-white rounded-2xl p-6 w-24">
+                            <span id="countdown-minutes" class="block text-4xl">00</span>
+                            <span class="block text-sm">Minutes</span>
+                        </div>
+                        <div class="bg-white rounded-2xl p-6 w-24">
+                            <span id="countdown-seconds" class="block text-4xl">00</span>
+                            <span class="block text-sm">Seconds</span>
+                        </div>
+                    </div>
+                    <div class="flex justify-center">
+                         <a href="#gallery" class="bg-white text-rose-600 px-8 py-4 rounded-full text-xl font-bold transition-transform hover:scale-105 shadow-lg">
+                            Get the Promo Now!
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <section id="features" class="py-32 bg-white">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-20 fade-in">
+                    <h2 class="text-5xl font-bold text-gray-800 mb-6">Why Choose EcoBottle?</h2>
+                    <p class="text-2xl text-gray-600 max-w-3xl mx-auto">Advanced technology for a healthy and sustainable lifestyle that will change the way you drink</p>
+                </div>
+                
+                <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-10 mb-20">
+                    <div class="text-center p-8 rounded-2xl bg-gradient-to-br from-blue-50 to-indigo-50 fade-in shadow-lg hover:shadow-xl transition-shadow">
+                        <div class="text-5xl mb-6">🌡️</div>
+                        <h3 class="text-2xl font-semibold mb-4 text-gray-800">Smart Temperature Sensor</h3>
+                        <p class="text-gray-600 text-lg">Monitor your drink's temperature in real-time with an accurate and responsive digital display</p>
+                    </div>
+                    
+                    <div class="text-center p-8 rounded-2xl bg-gradient-to-br from-green-50 to-emerald-50 fade-in shadow-lg hover:shadow-xl transition-shadow">
+                        <div class="text-5xl mb-6">♻️</div>
+                        <h3 class="text-2xl font-semibold mb-4 text-gray-800">100% Eco-Friendly</h3>
+                        <p class="text-gray-600 text-lg">Made from high-quality recycled and recyclable materials</p>
+                    </div>
+                    
+                    <div class="text-center p-8 rounded-2xl bg-gradient-to-br from-purple-50 to-pink-50 fade-in shadow-lg hover:shadow-xl transition-shadow">
+                        <div class="text-5xl mb-6">🔋</div>
+                        <h3 class="text-2xl font-semibold mb-4 text-gray-800">Long-Lasting Battery</h3>
+                        <p class="text-gray-600 text-lg">Energy-saving technology with up to 6 months of battery life on a single charge</p>
+                    </div>
+                    
+                    <div class="text-center p-8 rounded-2xl bg-gradient-to-br from-orange-50 to-red-50 fade-in shadow-lg hover:shadow-xl transition-shadow">
+                        <div class="text-5xl mb-6">💧</div>
+                        <h3 class="text-2xl font-semibold mb-4 text-gray-800">Optimal Capacity</h3>
+                        <p class="text-gray-600 text-lg">An ideal volume of 750ml for your daily hydration needs</p>
+                    </div>
+                </div>
+
+                <div class="border-t-4 border-gradient-to-r from-blue-500 to-purple-500 pt-16">
+                    <div class="text-center mb-12 fade-in">
+                        <h3 class="text-4xl font-bold text-gray-800 mb-4">Join the EcoBottle Community</h3>
+                        <p class="text-xl text-gray-600 max-w-3xl mx-auto">Get the latest updates, healthy living tips, exclusive offers, and connect directly with our team</p>
+                    </div>
+                    
+                    <div class="grid lg:grid-cols-2 gap-12 max-w-6xl mx-auto">
+                        <div>
+                            <form id="newsletterForm" class="bg-gradient-to-br from-blue-50 to-indigo-50 p-8 rounded-3xl shadow-2xl fade-in border border-blue-100">
+                                <div class="text-center mb-6">
+                                    <h4 class="text-2xl font-bold text-gray-800 mb-2">📧 Newsletter</h4>
+                                    <p class="text-gray-600">Get tips and the latest updates</p>
+                                </div>
+                                
+                                <div class="mb-6">
+                                    <label for="name" class="block text-lg font-semibold text-gray-700 mb-3">Full Name</label>
+                                    <input type="text" id="name" name="name" class="w-full px-6 py-4 border border-gray-300 rounded-xl focus:ring-2 focus:ring-blue-500 focus:border-transparent transition-all text-lg" placeholder="Enter your name">
+                                    <div id="nameError" class="error-message text-red-500 text-sm mt-2"></div>
+                                </div>
+                                
+                                <div class="mb-6">
+                                    <label for="email" class="block text-lg font-semibold text-gray-700 mb-3">Email</label>
+                                    <input type="email" id="email" name="email" class="w-full px-6 py-4 border border-gray-300 rounded-xl focus:ring-2 focus:ring-blue-500 focus:border-transparent transition-all text-lg" placeholder="name@email.com">
+                                    <div id="emailError" class="error-message text-red-500 text-sm mt-2"></div>
+                                </div>
+                                
+                                <button type="submit" class="w-full btn-primary text-white py-4 rounded-xl font-semibold text-xl">
+                                    Subscribe to Newsletter 📧
+                                </button>
+                                
+                                <div id="successMessage" class="success-message bg-green-100 border border-green-400 text-green-700 px-6 py-4 rounded-xl mt-6 text-center text-lg">
+                                    <strong>Thank you!</strong> You have successfully subscribed to the EcoBottle newsletter. 🎉
+                                </div>
+                            </form>
+                        </div>
+                        
+                        <div class="space-y-6">
+                            <div class="text-center mb-8">
+                                <h4 class="text-2xl font-bold text-gray-800 mb-2">📞 Contact Us</h4>
+                                <p class="text-gray-600">Our team is ready to assist you!</p>
+                            </div>
+                            
+                            <div class="grid gap-6">
+                                <div class="bg-white p-6 rounded-xl shadow-lg hover:shadow-xl transition-shadow">
+                                    <div class="flex items-center space-x-4">
+                                        <div class="w-12 h-12 bg-gradient-to-r from-blue-500 to-purple-500 rounded-full flex items-center justify-center">
+                                            <span class="text-white text-xl">📧</span>
+                                        </div>
+                                        <div>
+                                            <h5 class="text-lg font-semibold text-gray-800">Email Support</h5>
+                                            <p class="text-gray-600">support@ecobottle.com</p>
+                                            <p class="text-sm text-gray-500">Response within 24 hours</p>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <div class="bg-white p-6 rounded-xl shadow-lg hover:shadow-xl transition-shadow">
+                                    <div class="flex items-center space-x-4">
+                                        <div class="w-12 h-12 bg-gradient-to-r from-green-500 to-emerald-500 rounded-full flex items-center justify-center">
+                                            <span class="text-white text-xl">📱</span>
+                                        </div>
+                                        <div>
+                                            <h5 class="text-lg font-semibold text-gray-800">WhatsApp</h5>
+                                            <p class="text-gray-600">+62 812-3456-7890</p>
+                                            <p class="text-sm text-gray-500">Live chat with our team</p>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <div class="bg-white p-6 rounded-xl shadow-lg hover:shadow-xl transition-shadow">
+                                    <div class="flex items-center space-x-4">
+                                        <div class="w-12 h-12 bg-gradient-to-r from-orange-500 to-red-500 rounded-full flex items-center justify-center">
+                                            <span class="text-white text-xl">🕒</span>
+                                        </div>
+                                        <div>
+                                            <h5 class="text-lg font-semibold text-gray-800">Operating Hours</h5>
+                                            <p class="text-gray-600">Mon - Fri: 09:00 - 17:00 WIB</p>
+                                            <p class="text-sm text-gray-500">Sat: 09:00 - 15:00 WIB</p>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <div class="bg-gradient-to-r from-blue-500 to-purple-500 p-6 rounded-xl text-white">
+                                    <div class="text-center">
+                                        <h5 class="text-lg font-semibold mb-2">🌟 Follow Us on Social Media</h5>
+                                        <p class="text-blue-100 mb-4">Get daily tips and product updates</p>
+                                        <div class="flex justify-center space-x-4">
+                                            <a href="#" class="text-gray-400 hover:text-white transition-colors text-2xl">📘</a>
+                                            <a href="#" class="text-gray-400 hover:text-white transition-colors text-2xl">📷</a>
+                                            <a href="#" class="text-gray-400 hover:text-white transition-colors text-2xl">🐦</a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="comparison" class="py-20 bg-gradient-to-br from-slate-900 via-purple-900 to-slate-900 relative overflow-hidden">
+            <div class="absolute inset-0">
+                <div class="absolute top-20 left-10 w-72 h-72 bg-blue-500/10 rounded-full blur-3xl"></div>
+                <div class="absolute bottom-20 right-10 w-96 h-96 bg-purple-500/10 rounded-full blur-3xl"></div>
+                <div class="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] bg-gradient-to-r from-blue-500/5 to-purple-500/5 rounded-full blur-3xl"></div>
+            </div>
+            
+            <div class="container mx-auto px-6 relative z-10">
+                <div class="text-center mb-20 fade-in">
+                    <div class="inline-flex items-center justify-center w-20 h-20 bg-gradient-to-r from-blue-500 to-purple-500 rounded-full mb-8 shadow-2xl">
+                        <span class="text-white text-3xl">⚖️</span>
+                    </div>
+                    <h2 class="text-5xl font-bold text-white mb-6">Why Is EcoBottle Superior?</h2>
+                    <p class="text-2xl text-blue-200 max-w-3xl mx-auto">Compare the revolutionary advantages of EcoBottle with conventional bottles</p>
+                </div>
+                
+                <div class="max-w-6xl mx-auto">
+                    <div class="grid lg:grid-cols-2 gap-12 items-center">
+                        <div class="relative group fade-in">
+                            <div class="absolute -inset-1 bg-gradient-to-r from-green-400 via-blue-500 to-purple-600 rounded-3xl blur opacity-75 group-hover:opacity-100 transition duration-1000 group-hover:duration-200 animate-tilt"></div>
+                            <div class="relative bg-white p-10 rounded-3xl shadow-2xl">
+                                <div class="text-center mb-8">
+                                    <div class="w-20 h-20 bg-gradient-to-r from-green-400 to-emerald-500 rounded-full flex items-center justify-center mx-auto mb-6 shadow-xl">
+                                        <span class="text-white text-4xl">🌱</span>
+                                    </div>
+                                    <h3 class="text-3xl font-bold bg-gradient-to-r from-green-600 to-emerald-600 bg-clip-text text-transparent mb-2">EcoBottle</h3>
+                                    <p class="text-lg text-green-600 font-semibold">The Smart Bottle of the Future</p>
+                                    <div class="mt-4 inline-flex items-center px-4 py-2 bg-gradient-to-r from-green-100 to-emerald-100 rounded-full">
+                                        <span class="text-green-700 font-bold text-sm">🏆 BEST CHOICE</span>
+                                    </div>
+                                </div>
+                                
+                                <div class="space-y-5">
+                                    <div class="flex items-center p-4 bg-gradient-to-r from-green-50 to-emerald-50 rounded-xl border-l-4 border-green-400">
+                                        <div class="w-10 h-10 bg-green-500 rounded-full flex items-center justify-center mr-4">
+                                            <span class="text-white text-lg">🌡️</span>
+                                        </div>
+                                        <div>
+                                            <h4 class="font-bold text-gray-800">Digital Temperature Sensor</h4>
+                                            <p class="text-sm text-gray-600">Accuracy ±0.5°C, 2-second response</p>
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="flex items-center p-4 bg-gradient-to-r from-blue-50 to-cyan-50 rounded-xl border-l-4 border-blue-400">
+                                        <div class="w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center mr-4">
+                                            <span class="text-white text-lg">♻️</span>
+                                        </div>
+                                        <div>
+                                            <h4 class="font-bold text-gray-800">100% Eco-Friendly</h4>
+                                            <p class="text-sm text-gray-600">Recycled material + 1 tree program</p>
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="flex items-center p-4 bg-gradient-to-r from-purple-50 to-pink-50 rounded-xl border-l-4 border-purple-400">
+                                        <div class="w-10 h-10 bg-purple-500 rounded-full flex items-center justify-center mr-4">
+                                            <span class="text-white text-lg">🔋</span>
+                                        </div>
+                                        <div>
+                                            <h4 class="font-bold text-gray-800">Super Long-Lasting Battery</h4>
+                                            <p class="text-sm text-gray-600">6 months on a single charge, fast charging</p>
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="flex items-center p-4 bg-gradient-to-r from-orange-50 to-amber-50 rounded-xl border-l-4 border-orange-400">
+                                        <div class="w-10 h-10 bg-orange-500 rounded-full flex items-center justify-center mr-4">
+                                            <span class="text-white text-lg">🛡️</span>
+                                        </div>
+                                        <div>
+                                            <h4 class="font-bold text-gray-800">Premium Quality</h4>
+                                            <p class="text-sm text-gray-600">IPX7 waterproof + 2-year warranty</p>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <div class="mt-8 text-center">
+                                    <div class="bg-gradient-to-r from-green-500 to-emerald-500 text-white px-6 py-3 rounded-full inline-flex items-center space-x-2 shadow-lg">
+                                        <span class="text-2xl">⭐</span>
+                                        <span class="font-bold">Rating 4.9/5</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="hidden lg:block absolute left-1/2 top-1/2 transform -translate-x-1/2 -translate-y-1/2 z-20">
+                            <div class="w-20 h-20 bg-gradient-to-r from-red-500 to-orange-500 rounded-full flex items-center justify-center shadow-2xl border-4 border-white">
+                                <span class="text-white font-bold text-xl">VS</span>
+                            </div>
+                        </div>
+                        
+                        <div class="relative group fade-in">
+                            <div class="absolute -inset-1 bg-gradient-to-r from-gray-400 to-gray-600 rounded-3xl blur opacity-50 group-hover:opacity-75 transition duration-1000"></div>
+                            <div class="relative bg-white p-10 rounded-3xl shadow-2xl">
+                                <div class="text-center mb-8">
+                                    <div class="w-20 h-20 bg-gradient-to-r from-gray-400 to-gray-500 rounded-full flex items-center justify-center mx-auto mb-6 shadow-xl">
+                                        <span class="text-white text-4xl">🥤</span>
+                                    </div>
+                                    <h3 class="text-3xl font-bold text-gray-700 mb-2">Ordinary Bottle</h3>
+                                    <p class="text-lg text-gray-500 font-semibold">Conventional Bottle</p>
+                                    <div class="mt-4 inline-flex items-center px-4 py-2 bg-gray-100 rounded-full">
+                                        <span class="text-gray-600 font-bold text-sm">📉 OLD TECHNOLOGY</span>
+                                    </div>
+                                </div>
+                                
+                                <div class="space-y-5">
+                                    <div class="flex items-center p-4 bg-gray-50 rounded-xl border-l-4 border-red-400 opacity-75">
+                                        <div class="w-10 h-10 bg-red-500 rounded-full flex items-center justify-center mr-4">
+                                            <span class="text-white text-lg">❌</span>
+                                        </div>
+                                        <div>
+                                            <h4 class="font-bold text-gray-600">No Temperature Sensor</h4>
+                                            <p class="text-sm text-gray-500">Doesn't show drink temperature</p>
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="flex items-center p-4 bg-gray-50 rounded-xl border-l-4 border-red-400 opacity-75">
+                                        <div class="w-10 h-10 bg-red-500 rounded-full flex items-center justify-center mr-4">
+                                            <span class="text-white text-lg">🗑️</span>
+                                        </div>
+                                        <div>
+                                            <h4 class="font-bold text-gray-600">Damages the Environment</h4>
+                                            <p class="text-sm text-gray-500">Harmful single-use plastic</p>
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="flex items-center p-4 bg-gray-50 rounded-xl border-l-4 border-red-400 opacity-75">
+                                        <div class="w-10 h-10 bg-red-500 rounded-full flex items-center justify-center mr-4">
+                                            <span class="text-white text-lg">⚡</span>
+                                        </div>
+                                        <div>
+                                            <h4 class="font-bold text-gray-600">No Technology</h4>
+                                            <p class="text-sm text-gray-500">No smart features</p>
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="flex items-center p-4 bg-gray-50 rounded-xl border-l-4 border-red-400 opacity-75">
+                                        <div class="w-10 h-10 bg-red-500 rounded-full flex items-center justify-center mr-4">
+                                            <span class="text-white text-lg">💔</span>
+                                        </div>
+                                        <div>
+                                            <h4 class="font-bold text-gray-600">Low Quality</h4>
+                                            <p class="text-sm text-gray-500">Breaks easily, no warranty</p>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <div class="mt-8 text-center">
+                                    <div class="bg-gray-400 text-white px-6 py-3 rounded-full inline-flex items-center space-x-2 shadow-lg opacity-75">
+                                        <span class="text-2xl">⭐</span>
+                                        <span class="font-bold">Rating 2.1/5</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="text-center mt-16 fade-in">
+                        <div class="bg-gradient-to-r from-green-500 via-blue-500 to-purple-500 rounded-3xl p-8 text-white max-w-3xl mx-auto shadow-2xl">
+                            <h3 class="text-3xl font-bold mb-4">The Choice is Clear! 🎯</h3>
+                            <p class="text-xl text-blue-100 mb-6">Join 50,000+ users who have experienced the difference</p>
+                            <button onclick="scrollToSection('demo')" class="bg-white text-blue-600 px-8 py-4 rounded-full font-bold text-lg hover:bg-blue-50 transition-all hover:scale-105 shadow-xl">
+                                🚀 Try the EcoBottle Demo Now
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="demo" class="py-20 bg-gradient-to-br from-blue-50 to-indigo-100">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-16 fade-in">
+                    <h2 class="text-4xl font-bold text-gray-800 mb-4">Try EcoBottle's Features Now!</h2>
+                    <p class="text-xl text-gray-600">An interactive simulation of the temperature sensor and other smart features</p>
+                </div>
+                
+                <div class="max-w-4xl mx-auto">
+                    <div class="grid md:grid-cols-2 gap-12 items-center">
+                        <div class="fade-in">
+                            <div class="bg-white p-8 rounded-3xl shadow-2xl">
+                                <div class="text-center mb-6">
+                                    <h3 class="text-2xl font-bold text-gray-800 mb-2">Temperature Sensor Demo</h3>
+                                    <p class="text-gray-600">Click the buttons to change the temperature</p>
+                                </div>
+                                
+                                <div class="relative mx-auto w-48 h-64 mb-8">
+                                    <svg viewBox="0 0 200 280" class="w-full h-full">
+                                        <rect x="40" y="60" width="120" height="200" rx="60" fill="url(#demoBottleGradient)" stroke="#0369a1" stroke-width="3"/>
+                                        
+                                        <rect x="60" y="40" width="80" height="25" rx="12" fill="#1e40af"/>
+                                        
+                                        <rect x="70" y="100" width="60" height="35" rx="8" fill="#1f2937"/>
+                                        <text id="demoTemp" x="100" y="122" text-anchor="middle" fill="#10b981" font-size="14" font-weight="bold">25°C</text>
+                                        
+                                        <rect id="waterLevel" x="50" y="150" width="100" height="100" rx="50" fill="url(#demoWaterGradient)" opacity="0.7"/>
+                                        
+                                        <defs>
+                                            <linearGradient id="demoBottleGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                                                <stop offset="0%" style="stop-color:#f0f9ff"/>
+                                                <stop offset="100%" style="stop-color:#e0f2fe"/>
+                                            </linearGradient>
+                                            <linearGradient id="demoWaterGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+                                                <stop id="waterColor1" offset="0%" style="stop-color:#06b6d4"/>
+                                                <stop id="waterColor2" offset="100%" style="stop-color:#0891b2"/>
+                                            </linearGradient>
+                                        </defs>
+                                    </svg>
+                                </div>
+                                
+                                <div class="flex justify-center space-x-4">
+                                    <button id="cold-btn" class="bg-blue-500 hover:bg-blue-600 text-white px-6 py-3 rounded-full font-semibold transition-all hover:scale-105">
+                                        ❄️ Cold
+                                    </button>
+                                    <button id="warm-btn" class="bg-orange-500 hover:bg-orange-600 text-white px-6 py-3 rounded-full font-semibold transition-all hover:scale-105">
+                                        🔥 Warm
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="fade-in">
+                            <div class="space-y-6">
+                                <div class="bg-white p-6 rounded-xl shadow-lg">
+                                    <h4 class="text-lg font-semibold text-gray-800 mb-3">💧 Hydration Monitor</h4>
+                                    <div class="bg-gray-200 rounded-full h-4 mb-2">
+                                        <div id="hydrationBar" class="bg-gradient-to-r from-blue-400 to-blue-600 h-4 rounded-full transition-all duration-1000" style="width: 65%"></div>
+                                    </div>
+                                    <p class="text-sm text-gray-600">Daily goal: <span id="hydrationText">65%</span> reached</p>
+                                    <button id="drink-btn" class="mt-3 bg-blue-500 hover:bg-blue-600 text-white px-4 py-2 rounded-lg text-sm transition-all">
+                                        Drink Now
+                                    </button>
+                                </div>
+                                
+                                <div class="bg-white p-6 rounded-xl shadow-lg">
+                                    <h4 class="text-lg font-semibold text-gray-800 mb-3">🔋 Battery Status</h4>
+                                    <div class="flex items-center space-x-3">
+                                        <div class="bg-gray-200 rounded-full h-3 flex-1">
+                                            <div class="bg-gradient-to-r from-green-400 to-green-600 h-3 rounded-full" style="width: 85%"></div>
+                                        </div>
+                                        <span class="text-sm font-semibold text-green-600">85%</span>
+                                    </div>
+                                    <p class="text-sm text-gray-600 mt-2">Estimated: 4 months remaining</p>
+                                </div>
+                                
+                                <div class="bg-white p-6 rounded-xl shadow-lg">
+                                    <h4 class="text-lg font-semibold text-gray-800 mb-3">🌱 Environmental Impact</h4>
+                                    <div class="grid grid-cols-2 gap-4 text-center">
+                                        <div>
+                                            <div class="text-2xl font-bold text-green-600" id="bottlesSaved">247</div>
+                                            <div class="text-xs text-gray-600">Plastic bottles<br>avoided</div>
+                                        </div>
+                                        <div>
+                                            <div class="text-2xl font-bold text-blue-600">12kg</div>
+                                            <div class="text-xs text-gray-600">CO2 reduced</div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+        <section class="py-16 bg-gradient-to-r from-blue-600 to-purple-600">
+            <div class="container mx-auto px-6 text-center">
+                <div class="fade-in">
+                    <h2 class="text-3xl font-bold text-white mb-8">EcoBottles Sold Today</h2>
+                    <div class="bg-white rounded-2xl p-8 max-w-md mx-auto shadow-2xl">
+                        <div class="counter-display text-6xl font-bold mb-6" id="salesCounter">0</div>
+                        <p class="text-gray-600 mb-6" id="salesStatus">Sales are increasing today! Join us!</p>
+                        <div class="flex justify-center space-x-4">
+                            <button id="decrement-btn" class="bg-red-500 hover:bg-red-600 text-white px-6 py-3 rounded-full font-semibold transition-all hover:scale-105">
+                                - Decrement
+                            </button>
+                            <button id="increment-btn" class="bg-green-500 hover:bg-green-600 text-white px-6 py-3 rounded-full font-semibold transition-all hover:scale-105">
+                                + Increment
+                            </button>
+                            <button id="reset-btn" class="bg-gray-500 hover:bg-gray-600 text-white px-6 py-3 rounded-full font-semibold transition-all hover:scale-105">
+                                Reset
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="gallery" class="py-20 bg-gray-50">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-16 fade-in">
+                    <h2 class="text-4xl font-bold text-gray-800 mb-4">Product Gallery</h2>
+                    <p class="text-xl text-gray-600">View EcoBottle from various angles</p>
+                </div>
+                
+                <div class="grid md:grid-cols-2 lg:grid-cols-5 gap-8 max-w-7xl mx-auto">
+                    <div class="gallery-item bg-white rounded-xl overflow-hidden shadow-lg cursor-pointer">
+                        <div class="h-48 flex items-center justify-center p-4">
+                            <img src="assets/images/produk2.png" alt="EcoBottle Classic" class="h-full w-auto object-contain">
+                        </div>
+                        <div class="p-4">
+                            <h3 class="text-lg font-semibold text-gray-800">EcoBottle Classic</h3>
+                            <p class="text-gray-600 text-sm mb-2">Front view with temperature display.</p>
+                            <div class="flex items-center justify-between my-2">
+                                <span class="text-xl font-bold text-purple-600">Rp 299.000</span>
+                            </div>
+                            <button onclick="scrollToSection('demo')" class="w-full btn-primary text-white py-2 rounded-xl text-sm font-semibold transition-all hover:scale-105">
+                                Buy Now
+                            </button>
+                        </div>
+                    </div>
+        
+                    <div class="gallery-item bg-white rounded-xl overflow-hidden shadow-lg cursor-pointer">
+                        <div class="h-48 flex items-center justify-center p-4">
+                            <img src="assets/images/produk4.png" alt="EcoBottle Pro Smart Edition" class="h-full w-auto object-contain">
+                        </div>
+                        <div class="p-4">
+                            <h3 class="text-lg font-semibold text-gray-800">EcoBottle Pro</h3>
+                            <p class="text-gray-600 text-sm mb-2">Premium version with Bluetooth.</p>
+                            <div class="flex items-center justify-between my-2">
+                                <span class="text-xl font-bold text-purple-600">Rp 499.000</span>
+                            </div>
+                            <button onclick="scrollToSection('demo')" class="w-full btn-primary text-white py-2 rounded-xl text-sm font-semibold transition-all hover:scale-105">
+                                Buy Now
+                            </button>
+                        </div>
+                    </div>
+        
+                    <div class="gallery-item bg-white rounded-xl overflow-hidden shadow-lg cursor-pointer">
+                        <div class="h-48 flex items-center justify-center p-4">
+                            <img src="assets/images/produk1.png" alt="EcoBottle Sport Athletic Series" class="h-full w-auto object-contain">
+                        </div>
+                        <div class="p-4">
+                            <h3 class="text-lg font-semibold text-gray-800">EcoBottle Sport</h3>
+                            <p class="text-gray-600 text-sm mb-2">Designed specifically for athletes.</p>
+                            <div class="flex items-center justify-between my-2">
+                                <span class="text-xl font-bold text-purple-600">Rp 350.000</span>
+                            </div>
+                            <button onclick="scrollToSection('demo')" class="w-full btn-primary text-white py-2 rounded-xl text-sm font-semibold transition-all hover:scale-105">
+                                Buy Now
+                            </button>
+                        </div>
+                    </div>
+        
+                    <div class="gallery-item bg-white rounded-xl overflow-hidden shadow-lg cursor-pointer">
+                        <div class="h-48 flex items-center justify-center p-4">
+                            <img src="assets/images/produk3.png" alt="EcoBottle Kids Fun Edition" class="h-full w-auto object-contain">
+                        </div>
+                        <div class="p-4">
+                            <h3 class="text-lg font-semibold text-gray-800">EcoBottle Kids</h3>
+                            <p class="text-gray-600 text-sm mb-2">Kids' version with a cheerful design.</p>
+                            <div class="flex items-center justify-between my-2">
+                                <span class="text-xl font-bold text-purple-600">Rp 250.000</span>
+                            </div>
+                            <button onclick="scrollToSection('demo')" class="w-full btn-primary text-white py-2 rounded-xl text-sm font-semibold transition-all hover:scale-105">
+                                Buy Now
+                            </button>
+                        </div>
+                    </div>
+
+                     <div class="gallery-item bg-white rounded-xl overflow-hidden shadow-lg cursor-pointer">
+                        <div class="h-48 flex items-center justify-center p-4">
+                            <img src="assets/images/produk2.png" alt="EcoBottle Kids Fun Edition" class="h-full w-auto object-contain">
+                        </div>
+                        <div class="p-4">
+                            <h3 class="text-lg font-semibold text-gray-800">EcoBottle Kids</h3>
+                            <p class="text-gray-600 text-sm mb-2">Kids' version with a cheerful design.</p>
+                            <div class="flex items-center justify-between my-2">
+                                <span class="text-xl font-bold text-purple-600">Rp 250.000</span>
+                            </div>
+                            <button onclick="scrollToSection('demo')" class="w-full btn-primary text-white py-2 rounded-xl text-sm font-semibold transition-all hover:scale-105">
+                                Buy Now
+                            </button>
+                        </div>
+                    </div>
+                     <div class="gallery-item bg-white rounded-xl overflow-hidden shadow-lg cursor-pointer">
+                        <div class="h-48 flex items-center justify-center p-4">
+                            <img src="assets/images/produk4.png" alt="EcoBottle Kids Fun Edition" class="h-full w-auto object-contain">
+                        </div>
+                        <div class="p-4">
+                            <h3 class="text-lg font-semibold text-gray-800">EcoBottle Kids</h3>
+                            <p class="text-gray-600 text-sm mb-2">Kids' version with a cheerful design.</p>
+                            <div class="flex items-center justify-between my-2">
+                                <span class="text-xl font-bold text-purple-600">Rp 250.000</span>
+                            </div>
+                            <button onclick="scrollToSection('demo')" class="w-full btn-primary text-white py-2 rounded-xl text-sm font-semibold transition-all hover:scale-105">
+                                Buy Now
+                            </button>
+                        </div>
+                    </div>
+                     <div class="gallery-item bg-white rounded-xl overflow-hidden shadow-lg cursor-pointer">
+                        <div class="h-48 flex items-center justify-center p-4">
+                            <img src="assets/images/produk1.png" alt="EcoBottle Kids Fun Edition" class="h-full w-auto object-contain">
+                        </div>
+                        <div class="p-4">
+                            <h3 class="text-lg font-semibold text-gray-800">EcoBottle Kids</h3>
+                            <p class="text-gray-600 text-sm mb-2">Kids' version with a cheerful design.</p>
+                            <div class="flex items-center justify-between my-2">
+                                <span class="text-xl font-bold text-purple-600">Rp 250.000</span>
+                            </div>
+                            <button onclick="scrollToSection('demo')" class="w-full btn-primary text-white py-2 rounded-xl text-sm font-semibold transition-all hover:scale-105">
+                                Buy Now
+                            </button>
+                        </div>
+                    </div>
+                     <div class="gallery-item bg-white rounded-xl overflow-hidden shadow-lg cursor-pointer">
+                        <div class="h-48 flex items-center justify-center p-4">
+                            <img src="assets/images/produk2.png" alt="EcoBottle Kids Fun Edition" class="h-full w-auto object-contain">
+                        </div>
+                        <div class="p-4">
+                            <h3 class="text-lg font-semibold text-gray-800">EcoBottle Kids</h3>
+                            <p class="text-gray-600 text-sm mb-2">Kids' version with a cheerful design.</p>
+                            <div class="flex items-center justify-between my-2">
+                                <span class="text-xl font-bold text-purple-600">Rp 250.000</span>
+                            </div>
+                            <button onclick="scrollToSection('demo')" class="w-full btn-primary text-white py-2 rounded-xl text-sm font-semibold transition-all hover:scale-105">
+                                Buy Now
+                            </button>
+                        </div>
+                    </div>
+                     <div class="gallery-item bg-white rounded-xl overflow-hidden shadow-lg cursor-pointer">
+                        <div class="h-48 flex items-center justify-center p-4">
+                            <img src="assets/images/produk3.png" alt="EcoBottle Kids Fun Edition" class="h-full w-auto object-contain">
+                        </div>
+                        <div class="p-4">
+                            <h3 class="text-lg font-semibold text-gray-800">EcoBottle Kids</h3>
+                            <p class="text-gray-600 text-sm mb-2">Kids' version with a cheerful design.</p>
+                            <div class="flex items-center justify-between my-2">
+                                <span class="text-xl font-bold text-purple-600">Rp 250.000</span>
+                            </div>
+                            <button onclick="scrollToSection('demo')" class="w-full btn-primary text-white py-2 rounded-xl text-sm font-semibold transition-all hover:scale-105">
+                                Buy Now
+                            </button>
+                        </div>
+                    </div>
+                    
+                    <div class="gallery-item bg-white rounded-xl overflow-hidden shadow-lg cursor-pointer">
+                        <div class="h-48 flex items-center justify-center p-4">
+                            <img src="assets/images/produk2.png" alt="EcoBottle Office Professional Series" class="h-full w-auto object-contain">
+                        </div>
+                        <div class="p-4">
+                            <h3 class="text-lg font-semibold text-gray-800">EcoBottle Office</h3>
+                            <p class="text-gray-600 text-sm mb-2">An elegant design for professionals.</p>
+                            <div class="flex items-center justify-between my-2">
+                                <span class="text-xl font-bold text-purple-600">Rp 320.000</span>
+                            </div>
+                            <button onclick="scrollToSection('demo')" class="w-full btn-primary text-white py-2 rounded-xl text-sm font-semibold transition-all hover:scale-105">
+                                Buy Now
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="testimonials" class="py-20 bg-gradient-to-br from-indigo-50 via-white to-purple-50 relative overflow-hidden">
+            <div class="absolute top-10 left-10 w-32 h-32 bg-blue-200/30 rounded-full blur-2xl"></div>
+            <div class="absolute bottom-10 right-10 w-40 h-40 bg-purple-200/30 rounded-full blur-2xl"></div>
+            <div class="absolute top-1/2 left-1/4 w-24 h-24 bg-green-200/20 rounded-full blur-xl"></div>
+            
+            <div class="container mx-auto px-6 relative z-10">
+                <div class="text-center mb-20 fade-in">
+                    <div class="inline-flex items-center justify-center w-20 h-20 bg-gradient-to-r from-pink-500 to-rose-500 rounded-full mb-8 shadow-2xl">
+                        <span class="text-white text-3xl">💬</span>
+                    </div>
+                    <h2 class="text-5xl font-bold text-gray-800 mb-6">Customer Success Stories</h2>
+                    <p class="text-2xl text-gray-600 max-w-3xl mx-auto">Over 50,000+ users have experienced the hydration revolution with EcoBottle</p>
+                    
+                    <div class="flex justify-center items-center space-x-8 mt-8">
+                        <div class="text-center">
+                            <div class="text-3xl font-bold text-blue-600">5/5</div>
+                            <div class="text-sm text-gray-600">Average Rating</div>
+                        </div>
+                        <div class="w-px h-12 bg-gray-300"></div>
+                        <div class="text-center">
+                            <div class="text-3xl font-bold text-green-600">50K+</div>
+                            <div class="text-sm text-gray-600">Active Users</div>
+                        </div>
+                        <div class="w-px h-12 bg-gray-300"></div>
+                        <div class="text-center">
+                            <div class="text-3xl font-bold text-purple-600">98%</div>
+                            <div class="text-sm text-gray-600">Satisfaction</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="grid lg:grid-cols-3 gap-8 max-w-7xl mx-auto">
+                    <div class="group relative fade-in">
+                        <div class="absolute -inset-1 bg-gradient-to-r from-blue-400 to-cyan-400 rounded-3xl blur opacity-25 group-hover:opacity-75 transition duration-1000"></div>
+                        <div class="relative bg-white p-8 rounded-3xl shadow-2xl border border-blue-100 hover:shadow-3xl transition-all duration-300">
+                            <div class="absolute -top-4 -left-4 w-12 h-12 bg-gradient-to-r from-blue-500 to-cyan-500 rounded-full flex items-center justify-center shadow-lg">
+                                <span class="text-white text-xl">"</span>
+                            </div>
+                            
+                            <div class="flex items-center mb-6">
+                                <div class="relative">
+                                    <div class="w-16 h-16 bg-gradient-to-r from-blue-500 to-cyan-500 rounded-full flex items-center justify-center text-white font-bold text-xl shadow-lg">A</div>
+                                    <div class="absolute -bottom-1 -right-1 w-6 h-6 bg-green-500 rounded-full border-2 border-white flex items-center justify-center">
+                                        <span class="text-white text-xs">✓</span>
+                                    </div>
+                                </div>
+                                <div class="ml-4">
+                                    <h4 class="font-bold text-gray-800 text-lg">Andi Pratama</h4>
+                                    <p class="text-blue-600 text-sm font-semibold">UI/UX Designer</p>
+                                    <div class="flex items-center mt-1">
+                                        <span class="text-xs text-gray-500">📍 Jakarta</span>
+                                        <span class="mx-2 text-gray-300">•</span>
+                                        <span class="text-xs text-gray-500">⏰ 3 months ago</span>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="mb-6">
+                                <div class="flex items-center mb-3">
+                                    <div class="flex text-yellow-400 text-lg">⭐⭐⭐⭐⭐</div>
+                                    <span class="ml-2 text-sm font-semibold text-gray-600">5.0</span>
+                                </div>
+                                <p class="text-gray-700 leading-relaxed text-lg italic">"EcoBottle is a game changer! As a designer, I love its minimalist yet functional design. The temperature sensor is super accurate and the battery lasts for ages. Perfect for a modern, eco-conscious lifestyle!"</p>
+                            </div>
+                            
+                            <div class="flex flex-wrap gap-2">
+                                <span class="px-3 py-1 bg-blue-100 text-blue-700 rounded-full text-xs font-medium">Cool Design</span>
+                                <span class="px-3 py-1 bg-green-100 text-green-700 rounded-full text-xs font-medium">Eco-Friendly</span>
+                                <span class="px-3 py-1 bg-purple-100 text-purple-700 rounded-full text-xs font-medium">Technology</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="group relative fade-in">
+                        <div class="absolute -inset-1 bg-gradient-to-r from-green-400 to-emerald-400 rounded-3xl blur opacity-25 group-hover:opacity-75 transition duration-1000"></div>
+                        <div class="relative bg-white p-8 rounded-3xl shadow-2xl border border-green-100 hover:shadow-3xl transition-all duration-300">
+                            <div class="absolute -top-4 -left-4 w-12 h-12 bg-gradient-to-r from-green-500 to-emerald-500 rounded-full flex items-center justify-center shadow-lg">
+                                <span class="text-white text-xl">"</span>
+                            </div>
+                            
+                            <div class="flex items-center mb-6">
+                                <div class="relative">
+                                    <div class="w-16 h-16 bg-gradient-to-r from-green-500 to-emerald-500 rounded-full flex items-center justify-center text-white font-bold text-xl shadow-lg">S</div>
+                                    <div class="absolute -bottom-1 -right-1 w-6 h-6 bg-green-500 rounded-full border-2 border-white flex items-center justify-center">
+                                        <span class="text-white text-xs">✓</span>
+                                    </div>
+                                </div>
+                                <div class="ml-4">
+                                    <h4 class="font-bold text-gray-800 text-lg">Sari Dewi</h4>
+                                    <p class="text-green-600 text-sm font-semibold">Marketing Manager</p>
+                                    <div class="flex items-center mt-1">
+                                        <span class="text-xs text-gray-500">📍 Surabaya</span>
+                                        <span class="mx-2 text-gray-300">•</span>
+                                        <span class="text-xs text-gray-500">⏰ 2 months ago</span>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="mb-6">
+                                <div class="flex items-center mb-3">
+                                    <div class="flex text-yellow-400 text-lg">⭐⭐⭐⭐⭐</div>
+                                    <span class="ml-2 text-sm font-semibold text-gray-600">5.0</span>
+                                </div>
+                                <p class="text-gray-700 leading-relaxed text-lg italic">"As a busy professional, EcoBottle is the best hydration partner! The temperature sensor helps me drink water at the ideal temperature. The long-lasting battery means I don't need to charge it often. The best investment for my health!"</p>
+                            </div>
+                            
+                            <div class="flex flex-wrap gap-2">
+                                <span class="px-3 py-1 bg-green-100 text-green-700 rounded-full text-xs font-medium">Practical</span>
+                                <span class="px-3 py-1 bg-blue-100 text-blue-700 rounded-full text-xs font-medium">Long Battery Life</span>
+                                <span class="px-3 py-1 bg-orange-100 text-orange-700 rounded-full text-xs font-medium">Health</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="group relative fade-in">
+                        <div class="absolute -inset-1 bg-gradient-to-r from-purple-400 to-pink-400 rounded-3xl blur opacity-25 group-hover:opacity-75 transition duration-1000"></div>
+                        <div class="relative bg-white p-8 rounded-3xl shadow-2xl border border-purple-100 hover:shadow-3xl transition-all duration-300">
+                            <div class="absolute -top-4 -left-4 w-12 h-12 bg-gradient-to-r from-purple-500 to-pink-500 rounded-full flex items-center justify-center shadow-lg">
+                                <span class="text-white text-xl">"</span>
+                            </div>
+                            
+                            <div class="flex items-center mb-6">
+                                <div class="relative">
+                                    <div class="w-16 h-16 bg-gradient-to-r from-purple-500 to-pink-500 rounded-full flex items-center justify-center text-white font-bold text-xl shadow-lg">R</div>
+                                    <div class="absolute -bottom-1 -right-1 w-6 h-6 bg-green-500 rounded-full border-2 border-white flex items-center justify-center">
+                                        <span class="text-white text-xs">✓</span>
+                                    </div>
+                                </div>
+                                <div class="ml-4">
+                                    <h4 class="font-bold text-gray-800 text-lg">Rizki Hakim</h4>
+                                    <p class="text-purple-600 text-sm font-semibold">Fitness Coach</p>
+                                    <div class="flex items-center mt-1">
+                                        <span class="text-xs text-gray-500">📍 Bandung</span>
+                                        <span class="mx-2 text-gray-300">•</span>
+                                        <span class="text-xs text-gray-500">⏰ 1 month ago</span>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="mb-6">
+                                <div class="flex items-center mb-3">
+                                    <div class="flex text-yellow-400 text-lg">⭐⭐⭐⭐⭐</div>
+                                    <span class="ml-2 text-sm font-semibold text-gray-600">5.0</span>
+                                </div>
+                                <p class="text-gray-700 leading-relaxed text-lg italic">"Perfect for fitness activities! It's durable, waterproof, and the temperature sensor is accurate. My clients are interested too. My favorite part is the environmental contribution with the '1 bottle = 1 tree' program. Highly recommended!"</p>
+                            </div>
+                            
+                            <div class="flex flex-wrap gap-2">
+                                <span class="px-3 py-1 bg-purple-100 text-purple-700 rounded-full text-xs font-medium">Fitness</span>
+                                <span class="px-3 py-1 bg-blue-100 text-blue-700 rounded-full text-xs font-medium">Waterproof</span>
+                                <span class="px-3 py-1 bg-green-100 text-green-700 rounded-full text-xs font-medium">Environment</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="text-center mt-16 fade-in">
+                    <div class="bg-gradient-to-r from-indigo-500 via-purple-500 to-pink-500 rounded-3xl p-8 text-white max-w-4xl mx-auto shadow-2xl">
+                        <h3 class="text-3xl font-bold mb-4">Join the EcoBottle Community! 🌟</h3>
+                        <p class="text-xl text-indigo-100 mb-6">Get the best hydration experience and contribute to a greener planet</p>
+                        <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                            <button onclick="scrollToSection('demo')" class="bg-white text-purple-600 px-8 py-4 rounded-full font-bold text-lg hover:bg-purple-50 transition-all hover:scale-105 shadow-xl">
+                                🚀 Try the Demo Now
+                            </button>
+                            <button onclick="scrollToSection('features')" class="bg-white/20 text-white px-8 py-4 rounded-full font-bold text-lg hover:bg-white/30 transition-all hover:scale-105 border-2 border-white/30">
+                                📖 Learn More
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-20 bg-gradient-to-br from-indigo-50 via-white to-purple-50">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-16 fade-in">
+                    <div class="inline-flex items-center justify-center w-16 h-16 bg-gradient-to-r from-blue-500 to-purple-500 rounded-full mb-6">
+                        <span class="text-white text-2xl">❓</span>
+                    </div>
+                    <h2 class="text-4xl font-bold text-gray-800 mb-4">Frequently Asked Questions</h2>
+                    <p class="text-xl text-gray-600 max-w-2xl mx-auto">Find comprehensive answers to all your questions about EcoBottle</p>
+                </div>
+                
+                <div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-x-12 gap-y-6">
+                    <div class="group bg-white rounded-2xl shadow-lg hover:shadow-2xl transition-all duration-300 border border-gray-100 overflow-hidden fade-in">
+                        <button class="accordion-header w-full p-8 text-left flex justify-between items-center hover:bg-gradient-to-r hover:from-blue-50 hover:to-purple-50 transition-all duration-300">
+                            <div class="flex items-start space-x-4">
+                                <div class="w-12 h-12 bg-gradient-to-r from-blue-500 to-purple-500 rounded-full flex items-center justify-center flex-shrink-0">
+                                    <span class="text-white text-xl">🌡️</span>
+                                </div>
+                                <h3 class="flex-grow text-xl font-semibold text-gray-800 group-hover:text-blue-600 transition-colors">How does the temperature sensor on EcoBottle work?</h3>
+                            </div>
+                            <div class="w-10 h-10 bg-gray-100 rounded-full flex items-center justify-center group-hover:bg-blue-100 transition-colors flex-shrink-0">
+                                <span class="accordion-icon text-xl text-gray-500 group-hover:text-blue-600 transition-colors">+</span>
+                            </div>
+                        </button>
+                        <div class="accordion-content px-8 pb-8">
+                            <div class="bg-gradient-to-r from-blue-50 to-purple-50 p-6 rounded-xl border-l-4 border-blue-500">
+                                <p class="text-gray-700 text-lg leading-relaxed">EcoBottle uses an accurate and responsive digital temperature sensor. The sensor is integrated with an LCD screen that displays your drink's temperature in real-time. This technology helps you maintain the optimal temperature for better hydration.</p>
+                                <div class="mt-4 flex items-center space-x-2 text-sm text-blue-600">
+                                    <span>💡</span>
+                                    <span class="font-medium">Accuracy up to ±0.5°C with a response time of less than 2 seconds</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="group bg-white rounded-2xl shadow-lg hover:shadow-2xl transition-all duration-300 border border-gray-100 overflow-hidden fade-in">
+                        <button class="accordion-header w-full p-8 text-left flex justify-between items-center hover:bg-gradient-to-r hover:from-green-50 hover:to-emerald-50 transition-all duration-300">
+                            <div class="flex items-start space-x-4">
+                                <div class="w-12 h-12 bg-gradient-to-r from-green-500 to-emerald-500 rounded-full flex items-center justify-center flex-shrink-0">
+                                    <span class="text-white text-xl">🔋</span>
+                                </div>
+                                <h3 class="flex-grow text-xl font-semibold text-gray-800 group-hover:text-green-600 transition-colors">How long does the EcoBottle battery last?</h3>
+                            </div>
+                            <div class="w-10 h-10 bg-gray-100 rounded-full flex items-center justify-center group-hover:bg-green-100 transition-colors flex-shrink-0">
+                                <span class="accordion-icon text-xl text-gray-500 group-hover:text-green-600 transition-colors">+</span>
+                            </div>
+                        </button>
+                        <div class="accordion-content px-8 pb-8">
+                            <div class="bg-gradient-to-r from-green-50 to-emerald-50 p-6 rounded-xl border-l-4 border-green-500">
+                                <p class="text-gray-700 text-lg leading-relaxed">The EcoBottle's battery can last up to 6 months with normal use. We use energy-saving technology that only activates the sensor when needed. Charging is very easy with the included USB-C cable.</p>
+                                <div class="mt-4 flex items-center space-x-2 text-sm text-green-600">
+                                    <span>⚡</span>
+                                    <span class="font-medium">Fast charging in 2 hours, automatic standby mode to save battery</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="group bg-white rounded-2xl shadow-lg hover:shadow-2xl transition-all duration-300 border border-gray-100 overflow-hidden fade-in">
+                        <button class="accordion-header w-full p-8 text-left flex justify-between items-center hover:bg-gradient-to-r hover:from-emerald-50 hover:to-teal-50 transition-all duration-300">
+                            <div class="flex items-start space-x-4">
+                                <div class="w-12 h-12 bg-gradient-to-r from-emerald-500 to-teal-500 rounded-full flex items-center justify-center flex-shrink-0">
+                                    <span class="text-white text-xl">🌱</span>
+                                </div>
+                                <h3 class="flex-grow text-xl font-semibold text-gray-800 group-hover:text-emerald-600 transition-colors">Is EcoBottle truly eco-friendly?</h3>
+                            </div>
+                            <div class="w-10 h-10 bg-gray-100 rounded-full flex items-center justify-center group-hover:bg-emerald-100 transition-colors flex-shrink-0">
+                                <span class="accordion-icon text-xl text-gray-500 group-hover:text-emerald-600 transition-colors">+</span>
+                            </div>
+                        </button>
+                        <div class="accordion-content px-8 pb-8">
+                            <div class="bg-gradient-to-r from-emerald-50 to-teal-50 p-6 rounded-xl border-l-4 border-emerald-500">
+                                <p class="text-gray-700 text-lg leading-relaxed">Yes! EcoBottle is made from 100% high-quality recycled and recyclable materials. We are committed to reducing single-use plastic waste. Every EcoBottle purchase contributes to our tree planting program.</p>
+                                <div class="mt-4 flex items-center space-x-2 text-sm text-emerald-600">
+                                    <span>🌍</span>
+                                    <span class="font-medium">Eco-friendly certification & '1 bottle = 1 tree planted' program</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="group bg-white rounded-2xl shadow-lg hover:shadow-2xl transition-all duration-300 border border-gray-100 overflow-hidden fade-in">
+                        <button class="accordion-header w-full p-8 text-left flex justify-between items-center hover:bg-gradient-to-r hover:from-orange-50 hover:to-amber-50 transition-all duration-300">
+                            <div class="flex items-start space-x-4">
+                                <div class="w-12 h-12 bg-gradient-to-r from-orange-500 to-amber-500 rounded-full flex items-center justify-center flex-shrink-0">
+                                    <span class="text-white text-xl">🧽</span>
+                                </div>
+                                <h3 class="flex-grow text-xl font-semibold text-gray-800 group-hover:text-orange-600 transition-colors">How do I clean my EcoBottle?</h3>
+                            </div>
+                            <div class="w-10 h-10 bg-gray-100 rounded-full flex items-center justify-center group-hover:bg-orange-100 transition-colors flex-shrink-0">
+                                <span class="accordion-icon text-xl text-gray-500 group-hover:text-orange-600 transition-colors">+</span>
+                            </div>
+                        </button>
+                        <div class="accordion-content px-8 pb-8">
+                            <div class="bg-gradient-to-r from-orange-50 to-red-50 p-6 rounded-xl border-l-4 border-orange-500">
+                                <p class="text-gray-700 text-lg leading-relaxed">EcoBottle is easy to clean with warm water and mild soap. The electronic parts are waterproof with an IPX7 rating. For a deep clean, you can use a bottle brush. Avoid using harsh chemicals that can damage the sensor.</p>
+                                <div class="mt-4 flex items-center space-x-2 text-sm text-orange-600">
+                                    <span>💧</span>
+                                    <span class="font-medium">IPX7 Waterproof - safe to wash under running water</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="group bg-white rounded-2xl shadow-lg hover:shadow-2xl transition-all duration-300 border border-gray-100 overflow-hidden fade-in">
+                        <button class="accordion-header w-full p-8 text-left flex justify-between items-center hover:bg-gradient-to-r hover:from-purple-50 hover:to-pink-50 transition-all duration-300">
+                            <div class="flex items-start space-x-4">
+                                <div class="w-12 h-12 bg-gradient-to-r from-purple-500 to-pink-500 rounded-full flex items-center justify-center flex-shrink-0">
+                                    <span class="text-white text-xl">🛡️</span>
+                                </div>
+                                <h3 class="flex-grow text-xl font-semibold text-gray-800 group-hover:text-purple-600 transition-colors">What is included in the EcoBottle warranty?</h3>
+                            </div>
+                            <div class="w-10 h-10 bg-gray-100 rounded-full flex items-center justify-center group-hover:bg-purple-100 transition-colors flex-shrink-0">
+                                <span class="accordion-icon text-xl text-gray-500 group-hover:text-purple-600 transition-colors">+</span>
+                            </div>
+                        </button>
+                        <div class="accordion-content px-8 pb-8">
+                            <div class="bg-gradient-to-r from-purple-50 to-pink-50 p-6 rounded-xl border-l-4 border-purple-500">
+                                <p class="text-gray-700 text-lg leading-relaxed">EcoBottle comes with a 2-year warranty on all electronic components (sensor, screen, battery) and a 1-year warranty on the bottle materials. The warranty covers manufacturing defects, not damage from use that is not in accordance with instructions.</p>
+                                <div class="mt-4 flex items-center space-x-2 text-sm text-purple-600">
+                                    <span>📞</span>
+                                    <span class="font-medium">24/7 customer service & replacement units available</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="group bg-white rounded-2xl shadow-lg hover:shadow-2xl transition-all duration-300 border border-gray-100 overflow-hidden fade-in">
+                        <button class="accordion-header w-full p-8 text-left flex justify-between items-center hover:bg-gradient-to-r hover:from-blue-50 hover:to-indigo-50 transition-all duration-300">
+                            <div class="flex items-start space-x-4">
+                                <div class="w-12 h-12 bg-gradient-to-r from-blue-500 to-indigo-500 rounded-full flex items-center justify-center flex-shrink-0">
+                                    <span class="text-white text-xl">📦</span>
+                                </div>
+                                <h3 class="flex-grow text-xl font-semibold text-gray-800 group-hover:text-blue-600 transition-colors">How long is the shipping time?</h3>
+                            </div>
+                            <div class="w-10 h-10 bg-gray-100 rounded-full flex items-center justify-center group-hover:bg-blue-100 transition-colors flex-shrink-0">
+                                <span class="accordion-icon text-xl text-gray-500 group-hover:text-blue-600 transition-colors">+</span>
+                            </div>
+                        </button>
+                        <div class="accordion-content px-8 pb-8">
+                            <div class="bg-gradient-to-r from-blue-50 to-indigo-50 p-6 rounded-xl border-l-4 border-blue-500">
+                                <p class="text-gray-700 text-lg leading-relaxed">Our standard shipping time is 3-5 business days for the Jakarta area. For other regions, it may take up to 7 business days. You will receive a tracking number to track your order.</p>
+                                <div class="mt-4 flex items-center space-x-2 text-sm text-blue-600">
+                                    <span>🚚</span>
+                                    <span class="font-medium">Free shipping for purchases over Rp 500.000</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="group bg-white rounded-2xl shadow-lg hover:shadow-2xl transition-all duration-300 border border-gray-100 overflow-hidden fade-in">
+                        <button class="accordion-header w-full p-8 text-left flex justify-between items-center hover:bg-gradient-to-r hover:from-green-50 hover:to-teal-50 transition-all duration-300">
+                            <div class="flex items-start space-x-4">
+                                <div class="w-12 h-12 bg-gradient-to-r from-green-500 to-teal-500 rounded-full flex items-center justify-center flex-shrink-0">
+                                    <span class="text-white text-xl">📱</span>
+                                </div>
+                                <h3 class="flex-grow text-xl font-semibold text-gray-800 group-hover:text-green-600 transition-colors">Is EcoBottle compatible with a mobile app?</h3>
+                            </div>
+                            <div class="w-10 h-10 bg-gray-100 rounded-full flex items-center justify-center group-hover:bg-green-100 transition-colors flex-shrink-0">
+                                <span class="accordion-icon text-xl text-gray-500 group-hover:text-green-600 transition-colors">+</span>
+                            </div>
+                        </button>
+                        <div class="accordion-content px-8 pb-8">
+                            <div class="bg-gradient-to-r from-green-50 to-teal-50 p-6 rounded-xl border-l-4 border-green-500">
+                                <p class="text-gray-700 text-lg leading-relaxed">Yes, the EcoBottle Pro model includes Bluetooth connectivity to connect with our mobile app. The app allows you to track your daily hydration, set drink reminders, and monitor battery status.</p>
+                                <div class="mt-4 flex items-center space-x-2 text-sm text-green-600">
+                                    <span>⭐</span>
+                                    <span class="font-medium">Available on the Google Play Store and App Store</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="group bg-white rounded-2xl shadow-lg hover:shadow-2xl transition-all duration-300 border border-gray-100 overflow-hidden fade-in">
+                        <button class="accordion-header w-full p-8 text-left flex justify-between items-center hover:bg-gradient-to-r hover:from-purple-50 hover:to-pink-50 transition-all duration-300">
+                            <div class="flex items-start space-x-4">
+                                <div class="w-12 h-12 bg-gradient-to-r from-purple-500 to-pink-500 rounded-full flex items-center justify-center flex-shrink-0">
+                                    <span class="text-white text-xl">💵</span>
+                                </div>
+                                <h3 class="flex-grow text-xl font-semibold text-gray-800 group-hover:text-purple-600 transition-colors">Is there a loyalty program for customers?</h3>
+                            </div>
+                            <div class="w-10 h-10 bg-gray-100 rounded-full flex items-center justify-center group-hover:bg-purple-100 transition-colors flex-shrink-0">
+                                <span class="accordion-icon text-xl text-gray-500 group-hover:text-purple-600 transition-colors">+</span>
+                            </div>
+                        </button>
+                        <div class="accordion-content px-8 pb-8">
+                            <div class="bg-gradient-to-r from-purple-50 to-pink-50 p-6 rounded-xl border-l-4 border-purple-500">
+                                <p class="text-gray-700 text-lg leading-relaxed">Of course! We have the EcoRewards loyalty program. Every purchase earns points that can be redeemed for discounts or free products. Register your email for more information!</p>
+                                <div class="mt-4 flex items-center space-x-2 text-sm text-purple-600">
+                                    <span>🎁</span>
+                                    <span class="font-medium">Get 50 welcome points when you sign up</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="group bg-white rounded-2xl shadow-lg hover:shadow-2xl transition-all duration-300 border border-gray-100 overflow-hidden fade-in">
+                        <button class="accordion-header w-full p-8 text-left flex justify-between items-center hover:bg-gradient-to-r hover:from-orange-50 hover:to-red-50 transition-all duration-300">
+                            <div class="flex items-start space-x-4">
+                                <div class="w-12 h-12 bg-gradient-to-r from-orange-500 to-red-500 rounded-full flex items-center justify-center flex-shrink-0">
+                                    <span class="text-white text-xl">🌳</span>
+                                </div>
+                                <h3 class="flex-grow text-xl font-semibold text-gray-800 group-hover:text-orange-600 transition-colors">What is EcoBottle's contribution to the environment?</h3>
+                            </div>
+                            <div class="w-10 h-10 bg-gray-100 rounded-full flex items-center justify-center group-hover:bg-orange-100 transition-colors flex-shrink-0">
+                                <span class="accordion-icon text-xl text-gray-500 group-hover:text-orange-600 transition-colors">+</span>
+                            </div>
+                        </button>
+                        <div class="accordion-content px-8 pb-8">
+                            <div class="bg-gradient-to-r from-orange-50 to-red-50 p-6 rounded-xl border-l-4 border-orange-500">
+                                <p class="text-gray-700 text-lg leading-relaxed">We are proud to be an eco-friendly brand. Every EcoBottle purchase contributes to a tree planting program in partnership with a non-profit organization. We also use recycled materials for our products.</p>
+                                <div class="mt-4 flex items-center space-x-2 text-sm text-orange-600">
+                                    <span>♻️</span>
+                                    <span class="font-medium">The '1 bottle sold = 1 tree planted' program</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="group bg-white rounded-2xl shadow-lg hover:shadow-2xl transition-all duration-300 border border-gray-100 overflow-hidden fade-in">
+                        <button class="accordion-header w-full p-8 text-left flex justify-between items-center hover:bg-gradient-to-r hover:from-blue-50 hover:to-indigo-50 transition-all duration-300">
+                            <div class="flex items-start space-x-4">
+                                <div class="w-12 h-12 bg-gradient-to-r from-blue-500 to-indigo-500 rounded-full flex items-center justify-center flex-shrink-0">
+                                    <span class="text-white text-xl">💳</span>
+                                </div>
+                                <h3 class="flex-grow text-xl font-semibold text-gray-800 group-hover:text-blue-600 transition-colors">What payment methods are accepted?</h3>
+                            </div>
+                            <div class="w-10 h-10 bg-gray-100 rounded-full flex items-center justify-center group-hover:bg-blue-100 transition-colors flex-shrink-0">
+                                <span class="accordion-icon text-xl text-gray-500 group-hover:text-blue-600 transition-colors">+</span>
+                            </div>
+                        </button>
+                        <div class="accordion-content px-8 pb-8">
+                            <div class="bg-gradient-to-r from-blue-50 to-indigo-50 p-6 rounded-xl border-l-4 border-blue-500">
+                                <p class="text-gray-700 text-lg leading-relaxed">We accept various payment methods, including bank transfers (BCA, Mandiri), credit cards (Visa, Mastercard), e-wallets (GoPay, OVO, DANA), and Cash on Delivery (COD) for certain areas.</p>
+                                <div class="mt-4 flex items-center space-x-2 text-sm text-blue-600">
+                                    <span>✅</span>
+                                    <span class="font-medium">Secure and encrypted payments</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-gray-800 text-white py-12">
+        <div class="container mx-auto px-6">
+            <div class="grid md:grid-cols-4 gap-8">
+                <div>
+                    <h3 class="text-2xl font-bold mb-4">🌱 EcoBottle</h3>
+                    <p class="text-gray-400">The smart hydration revolution with eco-friendly technology for a better future.</p>
+                </div>
+                
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Products</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="#" class="hover:text-white transition-colors">EcoBottle Classic</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">EcoBottle Pro</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Accessories</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Support</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="#" class="hover:text-white transition-colors">FAQ</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">User Guide</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Contact Support</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Follow Us</h4>
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-gray-400 hover:text-white transition-colors text-2xl">📘</a>
+                        <a href="#" class="text-gray-400 hover:text-white transition-colors text-2xl">📷</a>
+                        <a href="#" class="text-gray-400 hover:text-white transition-colors text-2xl">🐦</a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-700 mt-8 pt-8 text-center text-gray-400">
+                <p>&copy; 2024 EcoBottle. All rights reserved. Made with ❤️ for a greener planet.</p>
+            </div>
+        </div>
+    </footer>
+
+
+    <div id="chatbot" class="fixed bottom-6 right-6 z-50">
+        <button id="chatToggle" class="group relative bg-gradient-to-r from-blue-500 to-purple-600 hover:from-blue-600 hover:to-purple-700 text-white p-4 rounded-full shadow-2xl hover:shadow-3xl transition-all duration-300 hover:scale-110 animate-pulse">
+            <span id="chatIcon" class="text-2xl">🤖</span>
+            <div class="absolute -top-2 -right-2 w-6 h-6 bg-red-500 rounded-full flex items-center justify-center">
+                <span class="text-white text-xs font-bold">!</span>
+            </div>
+            <div class="absolute right-full mr-4 top-1/2 transform -translate-y-1/2 bg-gray-800 text-white px-4 py-2 rounded-xl text-sm opacity-0 group-hover:opacity-100 transition-opacity whitespace-nowrap">
+                Can I help you? 💬
+            </div>
+        </button>
+        
+        <div id="chatWindow" class="fixed right-6 bottom-20 w-96 h-[500px] bg-white rounded-3xl shadow-2xl border border-gray-100 opacity-0 invisible transition-all duration-500 transform scale-95 overflow-hidden md:w-96 md:h-[500px]">
+            <div class="bg-gradient-to-r from-blue-500 via-purple-500 to-pink-500 text-white p-6 relative overflow-hidden">
+                <div class="absolute inset-0 bg-black/10"></div>
+                <div class="relative z-10">
+                    <div class="flex items-center justify-between mb-2">
+                        <div class="flex items-center space-x-3">
+                            <div class="w-12 h-12 bg-white/20 rounded-full flex items-center justify-center backdrop-blur-sm">
+                                <span class="text-2xl">🤖</span>
+                            </div>
+                            <div>
+                                <h3 class="font-bold text-lg">EcoBot Assistant</h3>
+                                <div class="flex items-center space-x-2">
+                                    <div class="w-2 h-2 bg-green-400 rounded-full animate-pulse"></div>
+                                    <span class="text-sm opacity-90">Online</span>
+                                </div>
+                            </div>
+                        </div>
+                        <button id="close-chat-btn" class="w-8 h-8 bg-white/20 rounded-full flex items-center justify-center hover:bg-white/30 transition-colors">
+                            <span class="text-white text-lg">×</span>
+                        </button>
+                    </div>
+                    <p class="text-sm opacity-90">Your EcoBottle virtual assistant is ready to help! 🌱</p>
+                </div>
+                <div class="absolute -top-4 -right-4 w-20 h-20 bg-white/10 rounded-full"></div>
+                <div class="absolute -bottom-2 -left-2 w-16 h-16 bg-white/5 rounded-full"></div>
+            </div>
+            
+            <div id="chatMessages" class="h-80 p-4 overflow-y-auto space-y-4 bg-gradient-to-b from-gray-50 to-white">
+                <div class="flex items-start space-x-3">
+                    <div class="w-8 h-8 bg-gradient-to-r from-blue-500 to-purple-500 rounded-full flex items-center justify-center flex-shrink-0">
+                        <span class="text-white text-sm">🤖</span>
+                    </div>
+                    <div class="bg-white p-4 rounded-2xl rounded-tl-md shadow-sm border border-gray-100 max-w-xs">
+                        <p class="text-sm text-gray-800">Hello! I'm EcoBot, your EcoBottle virtual assistant. Can I help you with anything about our products? 😊</p>
+                        <div class="text-xs text-gray-500 mt-2">Just now</div>
+                    </div>
+                </div>
+                
+                <div class="flex flex-wrap gap-2 px-2">
+                    <button class="quick-message-btn bg-blue-100 hover:bg-blue-200 text-blue-700 px-3 py-2 rounded-full text-xs font-medium transition-colors" data-message="price">
+                        💰 Price
+                    </button>
+                    <button class="quick-message-btn bg-green-100 hover:bg-green-200 text-green-700 px-3 py-2 rounded-full text-xs font-medium transition-colors" data-message="buy">
+                        🛒 How to Buy
+                    </button>
+                    <button class="quick-message-btn bg-purple-100 hover:bg-purple-200 text-purple-700 px-3 py-2 rounded-full text-xs font-medium transition-colors" data-message="warranty">
+                        🛡️ Warranty
+                    </button>
+                </div>
+            </div>
+            
+            <div class="p-4 bg-white border-t border-gray-100">
+                <div class="flex items-center space-x-3">
+                    <div class="flex-1 relative">
+                        <input id="chatInput" type="text" placeholder="Type your message..." class="w-full px-4 py-3 bg-gray-50 border border-gray-200 rounded-2xl focus:ring-2 focus:ring-blue-500 focus:border-transparent transition-all text-sm pr-12">
+                        <button id="send-chat-btn" class="absolute right-2 top-1/2 transform -translate-y-1/2 bg-gradient-to-r from-blue-500 to-purple-500 hover:from-blue-600 hover:to-purple-600 text-white p-2 rounded-xl transition-all hover:scale-105">
+                            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 19l9 2-9-18-9 18 9-2zm0 0v-8"></path>
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+                <div class="flex items-center justify-center mt-2">
+                    <div class="flex items-center space-x-1 text-xs text-gray-400">
+                        <span>Powered by</span>
+                        <span class="font-semibold text-blue-500">EcoBot AI</span>
+                        <span>⚡</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="scripts/main.js"></script>
+</body>
+</html>
